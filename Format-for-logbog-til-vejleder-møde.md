@@ -1,13 +1,11 @@
-# 
-##
-### 
-Sted:
-	· Ø33-507-2 GR-C
-Tidspunkt: 
-	· 11:15 tirsdage
-Forberedelse: 
-	· Ingen umedlbar forberedelse 
-Dagsorden:
+
+### Sted
+* Ø33-507-2 GR-C
+### Tidspunkt
+* 11:15 tirsdage
+### Forberedelse
+* evt. forberedelse
+### Dagsorden
 	1. Præsentation
 	
 			
