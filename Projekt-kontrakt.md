@@ -2,7 +2,7 @@
 ## Kodning
 ### Kommentering
 * Alt er engelsk!
-* Javadoc standard: [indsæt guide]
+* Javadoc standard: [[Guide]](https://www.codeproject.com/Articles/658382/Basic-Javadoc-guide)
   * Classes, Constructers og Methoder bruger Javadoc
   * Resten bruger informativ kommentering 
 ### Code-review
