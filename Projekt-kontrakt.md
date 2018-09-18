@@ -18,7 +18,7 @@
 ## Møder
 ### Mødepligt
 * Generelt mødepligt om tirsdagen kl. 9
-* uge 42 er vi der ferie
+* uge 42 er der ferie
 * Acceptable undskylder går - dog forpligter man sig til at læse referat.
 * Dårlige undskyldninger = kage eller øl
 ### MødeFrekvens
