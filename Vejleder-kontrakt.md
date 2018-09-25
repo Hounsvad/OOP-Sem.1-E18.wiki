@@ -9,5 +9,21 @@
 ## Hjælp med at se på code
 * I forbindelse med vores egne code reviews forventer vi noget input angående det der er blevet lavet
 
-## Kommunikation 
-* Mødeindkaldelser kommer over discord, om nødvendigt e-mail
+# Kommunikation 
+* Mødeindkaldelser kommer over discord og e-mail
+* Mødeindkaldelser skal indeholde en dagsorden med tidspunkter og potentielt lokation.
+
+# Møde tidspunkt
+* Vi mødes tirsdage
+* Vejledermøde fra 11:15 - 12:00
+* Det forventes at alle møder til tiden
+* Alt fravær skal meldes rettidigt og med god årsag
+
+# Deadlines
+* Renskrevet referat er uploadet senest dagen efter mødet
+* Dagsorden for vejleder møde skal udsendes senest fredagen før så frem det er muligt
+* Alle medlemmer skal komme forberedt til møderne 
+
+# Hvad forventer vejlederen af os
+## Forberedelse
+* Vejlederen forventer at medlemmerne er forberedte og at de deltager
