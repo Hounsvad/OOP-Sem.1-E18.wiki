@@ -6,10 +6,15 @@
 ### Forberedelse
 * Kaffe og positiv arbejdsindstilling.
 ### Dagsorden
-1. Viderudvikling af vejleder kontrakt
-2. Arbejde med projektgrundlag
-3. Videns afstemmelse
-4. Vejledermøde kl. 11:15 til 12:00
-5. Færdiggørelse af vejleder- og gruppe kontrakt.
+* Viderudvikling af vejleder kontrakt
+* Arbejde med projektgrundlag
+* Videns afstemmelse
+* Vejledermøde kl. 11:15 til 12:00
+* Færdiggørelse af vejleder- og gruppe kontrakt.
 ### Resume
-1. Installering af Git Kraken og gennemgang af programmet
+* Alle mødt op
+* Installering af Git Kraken og gennemgang af programmet
+* Viderudvikling af vejleder kontrakt
+* Møde med vejleder
+* Færdiggjort vejleder- og gruppe kontrakt.
+* Lagt planer for næste uge 
