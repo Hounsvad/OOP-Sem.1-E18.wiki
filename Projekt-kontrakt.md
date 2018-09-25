@@ -1,6 +1,7 @@
 # Projekt kontrakt
 ## Arbejdsform
-**TOO BE WRITTEN**
+* Gruppearbejde på SDU
+* Hjemmearbejde i form af kodning og læsemateriale
 ## Kodning
 ### Kommentering
 * Alt er engelsk!
@@ -34,10 +35,12 @@
 ## Rapportskrivning
 **TO BE WRITTEN**
 ## Målsætninger og forventninger
-**TO BE WRITTEN**
+* En god karakter
+* Et fornuftigt projekt der opfylder de givne krav
+* Vi har en forventning om at lære en masse om programmering, gruppearbejde, rapportskrivning, processor osv. gennem projektarbejdet 
 ## Tidsplan
-**TO BE WRITTEN**
+* https://docs.google.com/document/d/1FRwwxA-JlME6n7m7RA_yQKpeaWYon8SYpxzNubpvLzM/edit
 ## Konflikt løsning
-**TO BE WRITTEN**
+* Skulle en konflikt opstå løses denne fælles i gruppen
 ## Evaluering
 **TO BE WRITTEN**
