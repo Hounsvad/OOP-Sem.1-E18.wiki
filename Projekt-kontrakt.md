@@ -1,4 +1,6 @@
 # Projekt kontrakt
+## Arbejdsform
+**TOO BE WRITTEN**
 ## Kodning
 ### Kommentering
 * Alt er engelsk!
@@ -31,6 +33,11 @@
 * Ingen skriver i GitHub - Det gøres fælles til møderne
 ## Rapportskrivning
 **TO BE WRITTEN**
-## Journal
+## Målsætninger og forventninger
 **TO BE WRITTEN**
-
+## Tidsplan
+**TO BE WRITTEN**
+## Konflikt løsning
+**TO BE WRITTEN**
+## Evaluering
+**TO BE WRITTEN**
