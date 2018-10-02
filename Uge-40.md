@@ -15,3 +15,4 @@
 * Reflektere over mødet og rette vores arbejde til
 ### Resume
 * Alle mødt op
+* Arbejde med problemfeltet
