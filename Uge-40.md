@@ -15,4 +15,8 @@
 * Reflektere over mødet og rette vores arbejde til
 ### Resume
 * Alle mødt op
-* Arbejde med problemfeltet
+* Arbejde med problemfelt og problemformulering
+* Kort snakket om World of Zuul og uploadet vores "rettede" template
+* Møde med vejleder
+* Længere snak omkring vore projektgrundlag
+* Aftalt at møde torsdag 4. okt 2018 for at udarbejde vores poster
