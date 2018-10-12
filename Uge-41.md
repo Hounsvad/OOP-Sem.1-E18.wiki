@@ -19,3 +19,19 @@
 * Midtvejsevaluering
 ### Feedback
 * Underproblemer til selve problemet
+# Fredag
+### Sted
+* Ø27-602-2
+### Mødetid
+* 10:00
+### Forberedelse
+* God indstilling
+### Dagsorden
+* Mødes i Jarvis
+* Find lokale
+* Færdiggøre projektgrundlag
+* Aflevere projektgrundlag
+### Resume
+* Alle mødt op på nær Andreas grundet sygdom
+* Skrevet projektgrundlag
+* Afleveret projektgrundlag
