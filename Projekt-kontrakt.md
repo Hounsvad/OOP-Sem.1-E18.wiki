@@ -33,7 +33,8 @@
 * Både derhjemme og til møder
 * Ingen skriver i GitHub - Det gøres fælles til møderne
 ## Rapportskrivning
-**TO BE WRITTEN**
+* Skrives både samlet og individuelt
+* Ny tekst gennemgås samlet til møder
 ## Målsætninger og forventninger
 * En god karakter
 * Et fornuftigt projekt der opfylder de givne krav
@@ -43,4 +44,5 @@
 ## Konflikt løsning
 * Skulle en konflikt opstå løses denne fælles i gruppen
 ## Evaluering
-**TO BE WRITTEN**
+* Vi evaluerer løbende samlet i gruppen
+* Samlet evaluering ved afslutning af spillet og rapporten
