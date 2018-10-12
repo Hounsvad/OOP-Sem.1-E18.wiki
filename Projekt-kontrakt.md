@@ -6,7 +6,7 @@
 ### Kommentering
 * Alt er engelsk!
 * Javadoc standard: [[Guide]](https://www.codeproject.com/Articles/658382/Basic-Javadoc-guide)
-  * Classes, Constructers og Methoder bruger Javadoc
+  * Classes, Constructors og Methods bruger Javadoc
   * Resten bruger informativ kommentering 
 ### Code-review
 * Peer-Code-Review (In-Person)
@@ -27,7 +27,7 @@
 ### MødeFrekvens
 * Tirsdag 9 - 16 - som udgangspunkt  
 ### Formalia
-* Referant besluttes på mødet - Frederik som fallback
+* Referent besluttes på mødet - Frederik som fallback
 ## Logbog
 * Outlines
 * Både derhjemme og til møder
