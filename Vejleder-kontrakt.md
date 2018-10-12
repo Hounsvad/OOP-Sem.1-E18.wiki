@@ -13,7 +13,7 @@
 * Mødeindkaldelser kommer over discord og e-mail
 * Mødeindkaldelser skal indeholde en dagsorden med tidspunkter og potentielt lokation.
 
-# Møde tidspunkt
+# Mødetidspunkt
 * Vi mødes tirsdage
 * Vejledermøde fra 11:15 - 12:00
 * Det forventes at alle møder til tiden
