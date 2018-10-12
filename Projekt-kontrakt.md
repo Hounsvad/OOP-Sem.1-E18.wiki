@@ -10,7 +10,7 @@
   * Resten bruger informativ kommentering 
 ### Code-review
 * Peer-Code-Review (In-Person)
-### Programmeringsprincipper
+### Programmerings Principper
 * K.I.S.S
 * S.O.L.I.D [[Læs mere her]](https://dzone.com/articles/the-solid-principles-in-real-life)
 ### Extra-curricular kode
