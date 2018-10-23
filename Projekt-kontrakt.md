@@ -27,7 +27,7 @@
 ### MødeFrekvens
 * Tirsdag 9 - 16 - som udgangspunkt  
 ### Formalia
-* Referent besluttes på mødet - Frederik som fallback
+* Referent besluttes på mødet - Benjamin som fallback
 ## Logbog
 * Outlines
 * Både derhjemme og til møder
