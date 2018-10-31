@@ -20,6 +20,7 @@
 * Gennemgang af Git og GitKraken
 * Spil strukturering i forhold til rum, storyline og hvad spillet skal indeholde
 * Nye opgaver/lektier uddelegeret  
+<br>  
 
 # Onsdag
 ### Sted
