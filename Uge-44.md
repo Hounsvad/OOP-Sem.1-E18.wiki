@@ -19,4 +19,19 @@
 * Code review samt gennemgang af det lavede arbejde
 * Gennemgang af Git og GitKraken
 * Spil strukturering i forhold til rum, storyline og hvad spillet skal indeholde
-* Nye opgaver/lektier uddelegeret
+* Nye opgaver/lektier uddelegeret  
+
+# Onsdag
+### Sted
+* Hjemme (online møde)
+### Mødetid
+* 09:00
+### Forberedelse
+* Gårsdagens lektier
+### Dagsorden
+* Snakke om de givne lektier
+* Arbejde med rapport
+### Resume
+* Gennemgang af lektier
+* Ændringer til spillet
+* Arbejdet med rapport
