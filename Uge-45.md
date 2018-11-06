@@ -11,6 +11,6 @@
 ### Resume
 * Alle mødt op
 * Code review samt gennemgang af det lavede arbejde
-* En del bøvl med Git. Vi har reevalueret måden hvorpå vi fremadrettet implementere nye ting
+* En del bøvl med Git. Vi har reevalueret måden hvorpå vi fremadrettet implementere nye ting. Fremadrettet beskriver vi i vores UML diagrammer inden der implementeres
 * Arbejde med rapport
 * Planlagt nyt online møde og givet lektier
