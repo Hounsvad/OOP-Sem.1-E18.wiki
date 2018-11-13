@@ -13,6 +13,7 @@
 ### Programmerings Principper
 * K.I.S.S
 * S.O.L.I.D [[Læs mere her]](https://dzone.com/articles/the-solid-principles-in-real-life)
+* Agile software development
 ### Extra-curricular kode
 * Ingen Extra-curricular kode, hvis ikke **_ALLE_** forstår det (altså kan forklare det basisk og bruge det)
 ## Github
