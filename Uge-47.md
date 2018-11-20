@@ -19,3 +19,4 @@
 * Møde med vejleder
 * Design overvejelser
 * Udarbejdelse af UML diagram (Første udgave)
+* Lektier
