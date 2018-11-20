@@ -15,3 +15,7 @@
   | Benjamin på logbog | Manglende plan |
   | | Manglende ansvar |
 * Planlægning af 2. iterations proces
+* Makroskopisk overblik over elementer i koden
+* Møde med vejleder
+* Design overvejelser
+* Udarbejdelse af UML diagram (Første udgave)
