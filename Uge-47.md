@@ -20,3 +20,22 @@
 * Design overvejelser
 * Udarbejdelse af UML diagram (Første udgave)
 * Lektier
+
+# Onsdag
+### Sted
+* Ø32-603a-2
+### Mødetid
+* 09:00
+### Forberedelse
+* Vores individuelle opgaver til i dag var:
+  * Sætte Rapporten op på Word-Online
+  * Skrive på rapporten
+  * Lave UML Diagram
+  * WOSController + InteractionCommunicator
+### Dagsorden
+* Fortsæt med at udforme UML diagram
+* Udarbejde det grafiske framework
+### Resume
+* Alle tilstede
+* Fylde UML diagrammet
+* Code review af Benjamins WOSController + InteractionCommunicator
