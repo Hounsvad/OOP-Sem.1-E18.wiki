@@ -7,7 +7,9 @@
 * Færdiggøre UML diagrammet
 * Uddelegere opgaver
 ### Resume
-* Alle undtagen Andreas tilstede
+* Alle tilstede, Andreas kom forsinket
   * begrundet for sent indkaldelse til mødet - godkendt
 * UML diagrammet er done
+***
+
 
