@@ -10,6 +10,7 @@
 * Alle tilstede, Andreas kom forsinket
   * begrundet for sent indkaldelse til mødet - godkendt
 * UML diagrammet er done
+* Udarbejde GUI layout
 ***
 
 
