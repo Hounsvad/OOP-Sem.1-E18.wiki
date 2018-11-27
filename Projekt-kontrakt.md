@@ -26,7 +26,7 @@
 * Acceptable undskylder går - dog forpligter man sig til at læse referat.
 * Dårlige undskyldninger = kage eller øl
 ### MødeFrekvens
-* Tirsdag 9 - 16 - som udgangspunkt  
+* Tirsdag 9 - 15 - som udgangspunkt  
 ### Formalia
 * Referent besluttes på mødet - Benjamin som fallback
 ## Logbog
