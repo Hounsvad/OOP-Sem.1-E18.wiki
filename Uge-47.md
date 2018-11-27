@@ -20,7 +20,7 @@
 * Design overvejelser
 * Udarbejdelse af UML diagram (Første udgave)
 * Lektier
-
+***
 # Onsdag
 ### Sted
 * Ø32-603a-2
