@@ -12,5 +12,28 @@
 * UML diagrammet er done
 * Udarbejde GUI layout
 ***
-
+# Onsdag
+### Sted
+* Ø6-614A- 
+### Mødetid
+* 09:00
+### Forberedelse
+* Oprette klasser:
+  * Player
+  * Item
+  * Inventory
+  * Displayable Unit
+  * SafetyPoint
+  * Interactable Object
+  * Phone
+  * Room
+  * Popupable
+### Dagsorden
+* Code review af vores nye klasser
+* Merge alt og gør det funktionelt
+* Rette UML diagrammet efter nye ændringer
+### Resume
+* Alle tilstede
+* Code Review
+* Gruppe programering
 
