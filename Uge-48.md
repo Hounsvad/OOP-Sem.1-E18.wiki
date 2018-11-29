@@ -51,5 +51,5 @@
 * Teste 1. iteration af 2. iteration
 ### Resume
 * Alle tilstede
-
+* Code Review
 
