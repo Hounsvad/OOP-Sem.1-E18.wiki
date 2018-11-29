@@ -36,4 +36,16 @@
 * Alle tilstede
 * Code Review
 * Gruppe programering
+***
+# Torsdag
+### Sted
+* Ø20-604b-1
+### Mødetid
+* 09:00
+### Dagsorden
+* Gør gamelogic færdig
+* Teste 1. iteration af 2. iteration
+### Resume
+* Alle tilstede
+
 
