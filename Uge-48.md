@@ -43,7 +43,11 @@
 ### Mødetid
 * 09:00
 ### Dagsorden
-* Gør gamelogic færdig
+* Færdiggøre spillet:
+  * GameContainer
+  * SafetyPoint
+  * Phone
+  * Grafikken
 * Teste 1. iteration af 2. iteration
 ### Resume
 * Alle tilstede
