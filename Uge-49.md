@@ -13,3 +13,4 @@
 * Code review
 * Ryddet op på koden
 * Tilføjet grafik
+* Uddelegerede hjemmeopgaver
