@@ -1,5 +1,5 @@
 # Mandag
-### Modested
+### Mødested
 * Ø22-508-1
 ### Mødetid
 * 09:00
@@ -14,3 +14,21 @@
 * Ryddet op på koden
 * Tilføjet grafik
 * Uddelegerede hjemmeopgaver
+***
+
+# Tirsdag
+### Mødested
+* Ø20-604-0
+### Mødetid
+* 09:00
+### Forberedelse
+* Programmere Popup logik
+* Færdiggøre Grafik
+### Dagsorden
+* Code Review
+* Vejledermøde
+### Resume
+* Alle tilstede undtagen Oliver
+  * begrundet sygdom - godkendt
+* Code Review
+* Holdt vejledermøde
