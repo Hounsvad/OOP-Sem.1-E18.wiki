@@ -32,3 +32,24 @@
   * begrundet sygdom - godkendt
 * Code Review
 * Holdt vejledermøde
+***
+
+# Torsdag
+### Mødested
+* Ø22-508-1
+### Mødetid
+* 09:00
+### Forberedelse
+* Phone popup fix
+* SafetyPoint popup fix
+### Dagsorden
+* Code review
+* Færdiggøre progress systemet
+* Bevægelse mellem rum
+### Hjemmeopaver
+* Færdiggøre progress system
+* Bugfixes
+### Resume
+* Alle tilstede
+* Code review
+* Bevægelse mellem rum
