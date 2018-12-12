@@ -11,3 +11,20 @@
 ### Resume
 * Alle tilstede
 * Code review
+***
+
+# Tirsdag
+### Mødested
+* Online (Teamviewer)
+### Mødetid
+* 12:00
+### Dagsorden
+* Gennemgang af hele Koden med forklaringer, så alle ved hvordan det hele virker
+* Udsende spillet til studiegangen
+* Begynde for alvor at uddelegere Rapporten
+### Resume
+* Alle tilstede
+* Gennemgang af hele Koden
+* Last-minute bug fixes
+* Udsende spillet samt spørgeskema
+* Valgt elementer af rapporten der skulle skrives til på Torsdag
