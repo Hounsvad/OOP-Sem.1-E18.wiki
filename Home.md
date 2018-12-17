@@ -1,1 +1,1 @@
-Welcome to the OOP-Sem.1-2018 wiki!
+![](https://imgur.com/c6zAUfp)
