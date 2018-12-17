@@ -40,6 +40,7 @@
 * Samle vores rapport bidrag
 * Uddelegere nye rapport afsnit
 ### Resume
+* Alle tilstede
 * Gjordt koden klar til aflevering
 * Sammenlagt vores arbejde fra rapportskrivningen
 * Uddelegeret rapport dele
