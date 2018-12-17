@@ -28,3 +28,18 @@
 * Last-minute bug fixes
 * Udsende spillet samt spørgeskema
 * Valgt elementer af rapporten der skulle skrives til på Torsdag
+***
+
+# Torsdag
+### Mødested
+* Online (Teamviewer)
+### Mødetid
+* 09:00
+### Dagsorden
+* Aflevere java-koden
+* Samle vores rapport bidrag
+* Uddelegere nye rapport afsnit
+### Resume
+* Gjordt koden klar til aflevering
+* Sammenlagt vores arbejde fra rapportskrivningen
+* Uddelegeret rapport dele
