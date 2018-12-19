@@ -38,16 +38,3 @@
 * Sammenlagt alle hjemmeskrevende dele af rapporten
 * Gennemgik rapporten
 ***
-# Torsdag
-### Mødested
-* Jarvis
-### Mødetid
-* 09.00
-### Dagsorden
-* Underskrive på rapporten
-* Aflevere rapporten
-* Føle lykken i at være færdig med projektet
-### Resume
-* Underskrevet rapporten
-* Afleveret rapporten
-* Følt lykken i at være færdig med projektet
